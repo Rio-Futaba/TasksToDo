@@ -5,3 +5,4 @@ After downloading this, please DO NOT place it right on the desktop - it will sl
 A "tasks.json" might show up, but it does no harm - it is where all your tasks are stored.
 Make sure to whitelist this exe before you launch on the anti-virus apps (including Microsoft Defender).
 I realize the issues with the UI where the dropdown menus have a light background and white text. I hope to fix it sometime later (if I still add new patches).
+If you want to drop me a feedback, come here: https://discord.gg/E8xvZkpg
